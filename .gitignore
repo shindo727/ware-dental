@@ -7,7 +7,7 @@ out/
 
 # env files
 .env
-.env*.example
+.env*.local
 
 # misc
 .DS_Store
